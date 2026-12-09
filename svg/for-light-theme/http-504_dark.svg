@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="640" height="480" fill="none">
+<g>
+      <rect x="200" y="78" width="84" height="78" rx="9" fill="#DBEAFE"/>
+      <rect x="208" y="78" width="5" height="66" rx="2.5" fill="#1E293B"/>
+      <rect x="259" y="78" width="5" height="66" rx="2.5" fill="#1E293B"/>
+      
+      <rect x="194" y="72" width="84" height="22" rx="7" fill="#1E293B"/>
+      <rect x="198" y="76" width="76" height="14" rx="4" fill="#EFF4FB"/>
+      <circle cx="207" cy="83" r="3.4" fill="#94A3B8"/>
+      <circle cx="217" cy="83" r="2.2" fill="#DCE6F5"/>
+      <rect x="226" y="79.5" width="40" height="3" rx="1.5" fill="#94A3B8"/>
+      <rect x="226" y="84.5" width="30" height="2.6" rx="1.3" fill="#DCE6F5"/>
+    
+      <rect x="194" y="100" width="84" height="22" rx="7" fill="#1E293B"/>
+      <rect x="198" y="104" width="76" height="14" rx="4" fill="#EFF4FB"/>
+      <circle cx="207" cy="111" r="3.4" fill="#2563EB"/>
+      <circle cx="217" cy="111" r="2.2" fill="#DBEAFE"/>
+      <rect x="226" y="107.5" width="40" height="3" rx="1.5" fill="#94A3B8"/>
+      <rect x="226" y="112.5" width="30" height="2.6" rx="1.3" fill="#DCE6F5"/>
+    
+      <rect x="194" y="128" width="84" height="22" rx="7" fill="#1E293B"/>
+      <rect x="198" y="132" width="76" height="14" rx="4" fill="#EFF4FB"/>
+      <circle cx="207" cy="139" r="3.4" fill="#94A3B8"/>
+      <circle cx="217" cy="139" r="2.2" fill="#DCE6F5"/>
+      <rect x="226" y="135.5" width="40" height="3" rx="1.5" fill="#94A3B8"/>
+      <rect x="226" y="140.5" width="30" height="2.6" rx="1.3" fill="#DCE6F5"/>
+    
+    </g>
+  
+        <g><circle cx="116" cy="114" r="2" fill="#2563EB"/><circle cx="128" cy="108" r="2" fill="#2563EB"/><circle cx="140" cy="102" r="2" fill="#2563EB"/><circle cx="152" cy="96" r="2" fill="#2563EB"/></g>
+        
+    <g>
+      <circle cx="173.5" cy="91.5" r="19" fill="#DBEAFE"/>
+      <circle cx="170" cy="88" r="19" fill="#2563EB"/>
+      
+        <g transform="translate(170, 88) scale(0.9104166666666665)">
+          <path fill-rule="evenodd" d="M0 -9.5 A9.5 9.5 0 1 0 0 9.5 A9.5 9.5 0 1 0 0 -9.5 Z M0 -6.3 A6.3 6.3 0 1 1 0 6.3 A6.3 6.3 0 1 1 0 -6.3 Z" fill="#FFFFFF"/>
+          <rect x="-1.5" y="-5.2" width="3" height="6.4" rx="1.5" fill="#FFFFFF"/>
+          <rect x="-1.2" y="-1.4" width="6.2" height="2.8" rx="1.4" fill="#FFFFFF" transform="rotate(32)"/>
+        </g>
+      
+    </g>
+  
+        
+      <g transform="translate(82, 214) scale(1, 1)">
+        <!-- Continuous forearm -> wrist -> back of palm behind phone -->
+        <path d="M-34 8 L-18 -26 C-17 -34, -15 -68, -12 -82 H29 V-34 L3 -28 L-13 8 Z" fill="#F2C9B4"/>
+        <path d="M-22 8 L-5 -28 L3 -28 L-13 8 Z" fill="#DDA88E" opacity="0.55"/>
+
+        <!-- Sleek smartphone body -->
+        <rect x="-14" y="-110" width="44" height="78" rx="9" fill="#1E293B"/>
+        <rect x="-10" y="-102" width="36" height="62" rx="5" fill="#2563EB"/>
+        <rect x="0" y="-106.5" width="16" height="2" rx="1" fill="#94A3B8"/>
+
+        <!-- Inner alert badge on phone screen -->
+        <circle cx="8" cy="-71" r="10.5" fill="#FFFFFF"/>
+        
+        <rect x="6.8125" y="-76.625" width="2.375" height="7.249999999999999" rx="1.1875" fill="#2563EB"/>
+        <circle cx="8" cy="-66.75" r="1.375" fill="#2563EB"/>
+      
+
+        <!-- Continuous organic palm heel + slender proportional thumb gripping left bezel -->
+        <path d="M-22.6 -16 C-19.5 -24, -18.5 -32, -18 -40 C-17.8 -48, -17 -54, -14.2 -61 C-11.8 -67.2, -9.2 -73.2, -6.4 -74.2 C-4.2 -75, -3.0 -72.6, -4.2 -70.2 C-6.2 -66.2, -8.4 -60.2, -10.2 -54.5 C-8.4 -45.5, -9.5 -36.8, -11.5 -30.5 C-13.2 -25, -15 -20, -16.5 -16 Z" fill="#F2C9B4"/>
+        <path d="M-17.8 -39 C-16.5 -33.5, -13.5 -30.5, -11.2 -31.8 C-12 -35.5, -15.2 -37.2, -17.8 -39 Z" fill="#DDA88E" opacity="0.45"/>
+
+        <!-- Curled fingertips wrapping cleanly around right bezel -->
+        <g transform="translate(29.5, -81.5) rotate(-10)">
+          <rect x="-5.2" y="-3.5" width="10.5" height="7" rx="3.5" fill="#DDA88E"/>
+          <rect x="-5.2" y="-3.5" width="10.5" height="5.4" rx="2.7" fill="#F2C9B4"/>
+        </g>
+        <g transform="translate(30, -72) rotate(-10)">
+          <rect x="-5.2" y="-3.5" width="10.5" height="7" rx="3.5" fill="#DDA88E"/>
+          <rect x="-5.2" y="-3.5" width="10.5" height="5.4" rx="2.7" fill="#F2C9B4"/>
+        </g>
+        <g transform="translate(29.2, -62.5) rotate(-10)">
+          <rect x="-5" y="-3.4" width="10" height="6.8" rx="3.4" fill="#DDA88E"/>
+          <rect x="-5" y="-3.4" width="10" height="5.2" rx="2.6" fill="#F2C9B4"/>
+        </g>
+      </g>
+</svg>
