@@ -1,0 +1,442 @@
+[
+  {
+    "slug": "http-400",
+    "code": "400",
+    "group": "4xx",
+    "category": "error",
+    "title": "Permintaan Tidak Valid",
+    "subtitle": "Format data yang dikirim belum sesuai. Periksa kembali isian kamu lalu coba lagi.",
+    "primaryCta": "Periksa Input",
+    "secondaryCta": "Kembali",
+    "assets": {
+      "forLightTheme": {
+        "svg": "svg/for-light-theme/http-400_dark.svg",
+        "png": "png/for-light-theme/http-400_dark.png"
+      },
+      "forDarkTheme": {
+        "svg": "svg/for-dark-theme/http-400_light.svg",
+        "png": "png/for-dark-theme/http-400_light.png"
+      }
+    }
+  },
+  {
+    "slug": "http-401",
+    "code": "401",
+    "group": "4xx",
+    "category": "error",
+    "title": "Sesi Berakhir",
+    "subtitle": "Kamu perlu masuk ulang untuk melanjutkan aktivitas di halaman ini.",
+    "primaryCta": "Masuk Kembali",
+    "secondaryCta": "Nanti Saja",
+    "assets": {
+      "forLightTheme": {
+        "svg": "svg/for-light-theme/http-401_dark.svg",
+        "png": "png/for-light-theme/http-401_dark.png"
+      },
+      "forDarkTheme": {
+        "svg": "svg/for-dark-theme/http-401_light.svg",
+        "png": "png/for-dark-theme/http-401_light.png"
+      }
+    }
+  },
+  {
+    "slug": "http-403",
+    "code": "403",
+    "group": "4xx",
+    "category": "error",
+    "title": "Akses Dibatasi",
+    "subtitle": "Akun kamu belum memiliki izin untuk membuka halaman atau fitur ini.",
+    "primaryCta": "Kembali",
+    "secondaryCta": "Minta Akses",
+    "assets": {
+      "forLightTheme": {
+        "svg": "svg/for-light-theme/http-403_dark.svg",
+        "png": "png/for-light-theme/http-403_dark.png"
+      },
+      "forDarkTheme": {
+        "svg": "svg/for-dark-theme/http-403_light.svg",
+        "png": "png/for-dark-theme/http-403_light.png"
+      }
+    }
+  },
+  {
+    "slug": "http-404",
+    "code": "404",
+    "group": "4xx",
+    "category": "error",
+    "title": "Halaman Tidak Ditemukan",
+    "subtitle": "Konten yang kamu cari sudah dipindahkan, dihapus, atau alamatnya keliru.",
+    "primaryCta": "Ke Beranda",
+    "secondaryCta": "Muat Ulang",
+    "assets": {
+      "forLightTheme": {
+        "svg": "svg/for-light-theme/http-404_dark.svg",
+        "png": "png/for-light-theme/http-404_dark.png"
+      },
+      "forDarkTheme": {
+        "svg": "svg/for-dark-theme/http-404_light.svg",
+        "png": "png/for-dark-theme/http-404_light.png"
+      }
+    }
+  },
+  {
+    "slug": "http-408",
+    "code": "408",
+    "group": "4xx",
+    "category": "error",
+    "title": "Waktu Permintaan Habis",
+    "subtitle": "Koneksi terlalu lama merespons. Pastikan jaringan stabil lalu coba ulangi.",
+    "primaryCta": "Coba Lagi",
+    "secondaryCta": "Batal",
+    "assets": {
+      "forLightTheme": {
+        "svg": "svg/for-light-theme/http-408_dark.svg",
+        "png": "png/for-light-theme/http-408_dark.png"
+      },
+      "forDarkTheme": {
+        "svg": "svg/for-dark-theme/http-408_light.svg",
+        "png": "png/for-dark-theme/http-408_light.png"
+      }
+    }
+  },
+  {
+    "slug": "http-409",
+    "code": "409",
+    "group": "4xx",
+    "category": "error",
+    "title": "Konflik Data Terdeteksi",
+    "subtitle": "Ada perubahan terbaru dari sesi lain. Muat ulang data sebelum menyimpan.",
+    "primaryCta": "Muat Ulang Data",
+    "secondaryCta": "Batal",
+    "assets": {
+      "forLightTheme": {
+        "svg": "svg/for-light-theme/http-409_dark.svg",
+        "png": "png/for-light-theme/http-409_dark.png"
+      },
+      "forDarkTheme": {
+        "svg": "svg/for-dark-theme/http-409_light.svg",
+        "png": "png/for-dark-theme/http-409_light.png"
+      }
+    }
+  },
+  {
+    "slug": "http-422",
+    "code": "422",
+    "group": "4xx",
+    "category": "error",
+    "title": "Data Tidak Dapat Diproses",
+    "subtitle": "Beberapa kolom masih keliru. Lengkapi bagian yang ditandai untuk lanjut.",
+    "primaryCta": "Perbaiki Form",
+    "secondaryCta": "Tutup",
+    "assets": {
+      "forLightTheme": {
+        "svg": "svg/for-light-theme/http-422_dark.svg",
+        "png": "png/for-light-theme/http-422_dark.png"
+      },
+      "forDarkTheme": {
+        "svg": "svg/for-dark-theme/http-422_light.svg",
+        "png": "png/for-dark-theme/http-422_light.png"
+      }
+    }
+  },
+  {
+    "slug": "http-429",
+    "code": "429",
+    "group": "4xx",
+    "category": "error",
+    "title": "Terlalu Banyak Permintaan",
+    "subtitle": "Aktivitas terlalu cepat. Tunggu beberapa saat sebelum mencoba lagi.",
+    "primaryCta": "Tunggu Sebentar",
+    "secondaryCta": "Kembali",
+    "assets": {
+      "forLightTheme": {
+        "svg": "svg/for-light-theme/http-429_dark.svg",
+        "png": "png/for-light-theme/http-429_dark.png"
+      },
+      "forDarkTheme": {
+        "svg": "svg/for-dark-theme/http-429_light.svg",
+        "png": "png/for-dark-theme/http-429_light.png"
+      }
+    }
+  },
+  {
+    "slug": "http-500",
+    "code": "500",
+    "group": "5xx",
+    "category": "error",
+    "title": "Terjadi Kesalahan Server",
+    "subtitle": "Sistem kami sedang mengalami kendala teknis. Tim kami sedang menanganinya.",
+    "primaryCta": "Coba Lagi",
+    "secondaryCta": "Laporkan",
+    "assets": {
+      "forLightTheme": {
+        "svg": "svg/for-light-theme/http-500_dark.svg",
+        "png": "png/for-light-theme/http-500_dark.png"
+      },
+      "forDarkTheme": {
+        "svg": "svg/for-dark-theme/http-500_light.svg",
+        "png": "png/for-dark-theme/http-500_light.png"
+      }
+    }
+  },
+  {
+    "slug": "http-502",
+    "code": "502",
+    "group": "5xx",
+    "category": "error",
+    "title": "Koneksi Gateway Bermasalah",
+    "subtitle": "Server tidak menerima respons yang valid dari layanan utama.",
+    "primaryCta": "Muat Ulang",
+    "secondaryCta": "Kembali",
+    "assets": {
+      "forLightTheme": {
+        "svg": "svg/for-light-theme/http-502_dark.svg",
+        "png": "png/for-light-theme/http-502_dark.png"
+      },
+      "forDarkTheme": {
+        "svg": "svg/for-dark-theme/http-502_light.svg",
+        "png": "png/for-dark-theme/http-502_light.png"
+      }
+    }
+  },
+  {
+    "slug": "http-503",
+    "code": "503",
+    "group": "5xx",
+    "category": "error",
+    "title": "Layanan Sedang Pemeliharaan",
+    "subtitle": "Server sementara tidak tersedia karena perawatan atau beban tinggi.",
+    "primaryCta": "Coba Nanti",
+    "secondaryCta": "Cek Status",
+    "assets": {
+      "forLightTheme": {
+        "svg": "svg/for-light-theme/http-503_dark.svg",
+        "png": "png/for-light-theme/http-503_dark.png"
+      },
+      "forDarkTheme": {
+        "svg": "svg/for-dark-theme/http-503_light.svg",
+        "png": "png/for-dark-theme/http-503_light.png"
+      }
+    }
+  },
+  {
+    "slug": "http-504",
+    "code": "504",
+    "group": "5xx",
+    "category": "error",
+    "title": "Gateway Tidak Merespons",
+    "subtitle": "Server membutuhkan waktu terlalu lama untuk menyelesaikan permintaanmu.",
+    "primaryCta": "Coba Lagi",
+    "secondaryCta": "Kembali",
+    "assets": {
+      "forLightTheme": {
+        "svg": "svg/for-light-theme/http-504_dark.svg",
+        "png": "png/for-light-theme/http-504_dark.png"
+      },
+      "forDarkTheme": {
+        "svg": "svg/for-dark-theme/http-504_light.svg",
+        "png": "png/for-dark-theme/http-504_light.png"
+      }
+    }
+  },
+  {
+    "slug": "net-offline",
+    "code": "OFFLINE",
+    "group": "5xx",
+    "category": "error",
+    "title": "Tidak Ada Koneksi Internet",
+    "subtitle": "Periksa Wi-Fi atau paket data selulermu, lalu coba muat ulang halaman.",
+    "primaryCta": "Coba Lagi",
+    "secondaryCta": "Pengaturan",
+    "assets": {
+      "forLightTheme": {
+        "svg": "svg/for-light-theme/net-offline_dark.svg",
+        "png": "png/for-light-theme/net-offline_dark.png"
+      },
+      "forDarkTheme": {
+        "svg": "svg/for-dark-theme/net-offline_light.svg",
+        "png": "png/for-dark-theme/net-offline_light.png"
+      }
+    }
+  },
+  {
+    "slug": "action-question",
+    "code": "QUESTION",
+    "group": "action",
+    "category": "info",
+    "title": "Yakin Ingin Melanjutkan?",
+    "subtitle": "Pastikan pilihan kamu sudah sesuai sebelum perubahan diterapkan.",
+    "primaryCta": "Ya, Lanjutkan",
+    "secondaryCta": "Batal",
+    "assets": {
+      "forLightTheme": {
+        "svg": "svg/for-light-theme/action-question_dark.svg",
+        "png": "png/for-light-theme/action-question_dark.png"
+      },
+      "forDarkTheme": {
+        "svg": "svg/for-dark-theme/action-question_light.svg",
+        "png": "png/for-dark-theme/action-question_light.png"
+      }
+    }
+  },
+  {
+    "slug": "state-correct",
+    "code": "CORRECT",
+    "group": "state",
+    "category": "success",
+    "title": "Data Sudah Tepat",
+    "subtitle": "Informasi berhasil diverifikasi dan sesuai dengan ketentuan yang berlaku.",
+    "primaryCta": "Lanjutkan",
+    "secondaryCta": null,
+    "assets": {
+      "forLightTheme": {
+        "svg": "svg/for-light-theme/state-correct_dark.svg",
+        "png": "png/for-light-theme/state-correct_dark.png"
+      },
+      "forDarkTheme": {
+        "svg": "svg/for-dark-theme/state-correct_light.svg",
+        "png": "png/for-dark-theme/state-correct_light.png"
+      }
+    }
+  },
+  {
+    "slug": "state-success",
+    "code": "SUCCESS",
+    "group": "state",
+    "category": "success",
+    "title": "Berhasil Disimpan!",
+    "subtitle": "Semua proses telah selesai dijalankan tanpa kendala.",
+    "primaryCta": "Selesai",
+    "secondaryCta": null,
+    "assets": {
+      "forLightTheme": {
+        "svg": "svg/for-light-theme/state-success_dark.svg",
+        "png": "png/for-light-theme/state-success_dark.png"
+      },
+      "forDarkTheme": {
+        "svg": "svg/for-dark-theme/state-success_light.svg",
+        "png": "png/for-dark-theme/state-success_light.png"
+      }
+    }
+  },
+  {
+    "slug": "action-logout",
+    "code": "LOGOUT",
+    "group": "action",
+    "category": "warning",
+    "title": "Keluar dari Akun?",
+    "subtitle": "Kamu perlu masuk kembali nanti untuk mengakses data dan riwayat akunmu.",
+    "primaryCta": "Ya, Keluar",
+    "secondaryCta": "Tetap Masuk",
+    "assets": {
+      "forLightTheme": {
+        "svg": "svg/for-light-theme/action-logout_dark.svg",
+        "png": "png/for-light-theme/action-logout_dark.png"
+      },
+      "forDarkTheme": {
+        "svg": "svg/for-dark-theme/action-logout_light.svg",
+        "png": "png/for-dark-theme/action-logout_light.png"
+      }
+    }
+  },
+  {
+    "slug": "action-back",
+    "code": "BACK",
+    "group": "action",
+    "category": "warning",
+    "title": "Kembali ke Halaman Sebelumnya?",
+    "subtitle": "Perubahan yang belum disimpan di halaman ini akan dibatalkan.",
+    "primaryCta": "Ya, Kembali",
+    "secondaryCta": "Lanjut Edit",
+    "assets": {
+      "forLightTheme": {
+        "svg": "svg/for-light-theme/action-back_dark.svg",
+        "png": "png/for-light-theme/action-back_dark.png"
+      },
+      "forDarkTheme": {
+        "svg": "svg/for-dark-theme/action-back_light.svg",
+        "png": "png/for-dark-theme/action-back_light.png"
+      }
+    }
+  },
+  {
+    "slug": "state-warning",
+    "code": "WARNING",
+    "group": "state",
+    "category": "warning",
+    "title": "Perhatian Diperlukan",
+    "subtitle": "Tindakan ini berdampak pada pengaturan aktif. Pastikan kamu sudah meninjaunya.",
+    "primaryCta": "Saya Mengerti",
+    "secondaryCta": "Batal",
+    "assets": {
+      "forLightTheme": {
+        "svg": "svg/for-light-theme/state-warning_dark.svg",
+        "png": "png/for-light-theme/state-warning_dark.png"
+      },
+      "forDarkTheme": {
+        "svg": "svg/for-dark-theme/state-warning_light.svg",
+        "png": "png/for-dark-theme/state-warning_light.png"
+      }
+    }
+  },
+  {
+    "slug": "action-delete",
+    "code": "DELETE",
+    "group": "action",
+    "category": "error",
+    "title": "Hapus Item Ini?",
+    "subtitle": "Data yang sudah dihapus tidak dapat dikembalikan lagi setelah dikonfirmasi.",
+    "primaryCta": "Hapus Permanen",
+    "secondaryCta": "Batal",
+    "assets": {
+      "forLightTheme": {
+        "svg": "svg/for-light-theme/action-delete_dark.svg",
+        "png": "png/for-light-theme/action-delete_dark.png"
+      },
+      "forDarkTheme": {
+        "svg": "svg/for-dark-theme/action-delete_light.svg",
+        "png": "png/for-dark-theme/action-delete_light.png"
+      }
+    }
+  },
+  {
+    "slug": "state-empty",
+    "code": "EMPTY",
+    "group": "state",
+    "category": "warning",
+    "title": "Belum Ada Data",
+    "subtitle": "Daftar ini masih kosong. Tambahkan item baru atau ubah kata kunci pencarian.",
+    "primaryCta": "Tambah Data",
+    "secondaryCta": "Tutup",
+    "assets": {
+      "forLightTheme": {
+        "svg": "svg/for-light-theme/state-empty_dark.svg",
+        "png": "png/for-light-theme/state-empty_dark.png"
+      },
+      "forDarkTheme": {
+        "svg": "svg/for-dark-theme/state-empty_light.svg",
+        "png": "png/for-dark-theme/state-empty_light.png"
+      }
+    }
+  },
+  {
+    "slug": "app-update",
+    "code": "UPDATE",
+    "group": "state",
+    "category": "info",
+    "title": "Pembaruan Tersedia",
+    "subtitle": "Versi terbaru menghadirkan peningkatan performa dan perbaikan stabilitas.",
+    "primaryCta": "Perbarui Sekarang",
+    "secondaryCta": "Nanti Saja",
+    "assets": {
+      "forLightTheme": {
+        "svg": "svg/for-light-theme/app-update_dark.svg",
+        "png": "png/for-light-theme/app-update_dark.png"
+      },
+      "forDarkTheme": {
+        "svg": "svg/for-dark-theme/app-update_light.svg",
+        "png": "png/for-dark-theme/app-update_light.png"
+      }
+    }
+  }
+]
