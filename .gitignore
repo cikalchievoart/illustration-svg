@@ -1,3 +1,9 @@
-node_modules/
+# Ignore everything in the root except png/, svg/, and .gitignore
+/*
+!.gitignore
+!png/
+!svg/
+
+# OS metadata
 .DS_Store
 Thumbs.db
