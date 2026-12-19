@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="640" height="480" fill="none">
+<g transform="rotate(-3 152 120)">
+      <rect x="94" y="63" width="128" height="128" rx="12" fill="#DBEAFE"/>
+      <rect x="88" y="56" width="128" height="128" rx="12" fill="#EFF4FB"/>
+      <rect x="89.5" y="57.5" width="125" height="125" rx="10.5" fill="#EFF4FB"/>
+      
+      <path d="M88 68 C88 61.4, 93.4 56, 100 56 H204 C210.6 56, 216 61.4, 216 68 V76 H88 Z" fill="#DCE6F5"/>
+      <circle cx="99" cy="66" r="2.2" fill="#2563EB"/>
+      <circle cx="106.5" cy="66" r="2.2" fill="#94A3B8"/>
+      <circle cx="114" cy="66" r="2.2" fill="#94A3B8" opacity="0.65"/>
+      <rect x="124" y="63.2" width="80" height="5.6" rx="2.8" fill="#FFFFFF" opacity="0.85"/>
+    
+      
+      
+        <!-- Form field 1 -->
+        <rect x="102" y="88" width="100" height="18" rx="5" fill="#FFFFFF"/>
+        <rect x="110" y="95" width="54" height="4.5" rx="2.25" fill="#94A3B8"/>
+        <!-- Form field 2 (malformed highlight) -->
+        <rect x="102" y="113" width="100" height="26" rx="6" fill="#DBEAFE"/>
+        <circle cx="114" cy="126" r="6" fill="#2563EB"/>
+        
+        <g transform="translate(114, 126) scale(0.3)">
+          <rect x="-2.1" y="-9.5" width="4.2" height="19" rx="2.1" fill="#FFFFFF" transform="rotate(45)"/>
+          <rect x="-2.1" y="-9.5" width="4.2" height="19" rx="2.1" fill="#FFFFFF" transform="rotate(-45)"/>
+        </g>
+      
+        <rect x="126" y="121" width="52" height="4.5" rx="2.25" fill="#2563EB"/>
+        <rect x="126" y="129" width="34" height="3.5" rx="1.75" fill="#94A3B8"/>
+        <!-- Bottom action skeleton -->
+        <rect x="102" y="148" width="46" height="12" rx="6" fill="#DCE6F5"/>
+        <!-- Jagged flat fracture -->
+        <path d="M148 144 L162 156 L152 169 L166 184 H172 L158 169 L168 156 L154 144 Z" fill="#FFFFFF"/>
+      
+    </g>
+  
+        
+        <g transform="translate(216, 154) rotate(16)">
+          <rect x="3" y="3.5" width="34" height="24" rx="6" fill="#DBEAFE"/>
+          <rect x="0" y="0" width="34" height="24" rx="6" fill="#EFF4FB"/>
+          <rect x="6" y="6.5" width="20" height="4" rx="2" fill="#2563EB"/>
+          <rect x="6" y="13.5" width="13" height="3.5" rx="1.75" fill="#94A3B8"/>
+        </g>
+      
+        
+    <g>
+      <circle cx="219.5" cy="63.5" r="20" fill="#DBEAFE"/>
+      <circle cx="216" cy="60" r="20" fill="#2563EB"/>
+      
+        <rect x="213.815" y="49.65" width="4.37" height="13.34" rx="2.185" fill="#FFFFFF"/>
+        <circle cx="216" cy="67.82" r="2.53" fill="#FFFFFF"/>
+      
+    </g>
+</svg>
