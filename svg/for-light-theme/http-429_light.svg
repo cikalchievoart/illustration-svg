@@ -1,36 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="640" height="480" fill="none">
+<g transform="translate(-5.5 -6)">
 <!-- Stacked queued request packet cards -->
-        <g>
-          <rect x="76" y="52" width="76" height="18" rx="6" fill="#EFF4FB"/>
-          <circle cx="87" cy="61" r="3.4" fill="#94A3B8"/>
-          <rect x="97" y="58.5" width="44" height="4.8" rx="2.4" fill="#94A3B8"/>
+        <g transform="translate(18 0)">
+          <rect x="76" y="52" width="76" height="18" rx="6" fill="#DFE9F7"/>
+          <circle cx="87" cy="61" r="3.4" fill="#8798B3"/>
+          <rect x="97" y="58.5" width="44" height="4.8" rx="2.4" fill="#8798B3"/>
 
-          <rect x="90" y="75" width="76" height="18" rx="6" fill="#EFF4FB"/>
+          <rect x="90" y="75" width="76" height="18" rx="6" fill="#DFE9F7"/>
           <circle cx="101" cy="84" r="3.4" fill="#2563EB"/>
-          <rect x="111" y="81.5" width="44" height="4.8" rx="2.4" fill="#94A3B8"/>
+          <rect x="111" y="81.5" width="44" height="4.8" rx="2.4" fill="#8798B3"/>
 
-          <rect x="104" y="98" width="76" height="18" rx="6" fill="#DBEAFE"/>
+          <rect x="104" y="98" width="76" height="18" rx="6" fill="#CFE1FC"/>
           <circle cx="115" cy="107" r="3.4" fill="#2563EB"/>
           <rect x="125" y="104.5" width="44" height="4.8" rx="2.4" fill="#2563EB"/>
         </g>
         <!-- Weighted barrier bollard post & base -->
         <rect x="142" y="192" width="38" height="8" rx="4" fill="#1E293B"/>
         <rect x="152" y="128" width="18" height="68" rx="6" fill="#1E293B"/>
-        <rect x="156.5" y="135" width="9" height="54" rx="3" fill="#EFF4FB" opacity="0.22"/>
+        <rect x="156.5" y="135" width="9" height="54" rx="3" fill="#DFE9F7" opacity="0.22"/>
         <!-- Barrier pivot housing -->
-        <circle cx="161" cy="136" r="9" fill="#EFF4FB"/>
+        <circle cx="161" cy="136" r="9" fill="#DFE9F7"/>
         <circle cx="161" cy="136" r="4.5" fill="#2563EB"/>
         <!-- Striped barrier arm -->
         <g transform="rotate(-6 161 136)">
-          <rect x="86" y="128" width="150" height="16" rx="6.5" fill="#EFF4FB"/>
-          <path d="M104 128 L96 144 H108 L116 128 Z M130 128 L122 144 H134 L142 128 Z M156 128 L148 144 H160 L168 128 Z M182 128 L174 144 H186 L194 128 Z M208 128 L200 144 H212 L220 128 Z" fill="#2563EB"/>
+          <rect x="78" y="128" width="166" height="16" rx="6.5" fill="#DFE9F7"/>
+          <path d="M91 128 H103 L95 144 H83 Z M113 128 H125 L117 144 H105 Z M137 128 H149 L141 144 H129 Z M181 128 H193 L185 144 H173 Z M205 128 H217 L209 144 H197 Z M227 128 H239 L231 144 H219 Z" fill="#2563EB"/>
           <circle cx="161" cy="136" r="5" fill="#1E293B"/>
         </g>
       
         
     <g>
-      <circle cx="231.5" cy="81.5" r="22" fill="#DBEAFE"/>
+      <circle cx="231.5" cy="81.5" r="22" fill="#CFE1FC"/>
       <circle cx="228" cy="78" r="22" fill="#2563EB"/>
       
         <g transform="translate(228, 78) scale(1.0541666666666665)">
@@ -40,4 +41,5 @@
         </g>
       
     </g>
+</g>
 </svg>

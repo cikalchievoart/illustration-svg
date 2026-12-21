@@ -1,84 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="640" height="480" fill="none">
+<g transform="translate(-6.5 -12)">
 <g>
       <!-- Offset depth card -->
-      <rect x="142" y="99" width="90" height="94" rx="9" fill="#DBEAFE"/>
+      <rect x="142" y="99" width="90" height="94" rx="9" fill="#CFE1FC"/>
       <!-- Cabinet feet -->
       <rect x="146" y="184" width="12" height="6" rx="2.5" fill="#1E293B"/>
       <rect x="204" y="184" width="12" height="6" rx="2.5" fill="#1E293B"/>
       <!-- Main dark cabinet frame -->
       <rect x="136" y="92" width="90" height="94" rx="8" fill="#1E293B"/>
       <!-- Top bezel highlight & indicator -->
-      <rect x="146" y="95.2" width="18" height="2.4" rx="1.2" fill="#94A3B8" opacity="0.5"/>
+      <rect x="146" y="95.2" width="18" height="2.4" rx="1.2" fill="#8798B3" opacity="0.5"/>
       <circle cx="215" cy="96.4" r="1.8" fill="#2563EB"/>
       <!-- Inner rack cavity -->
       <rect x="140" y="99" width="82" height="80" rx="5" fill="#FFFFFF"/>
       
       <!-- Blade chassis -->
-      <rect x="142" y="101" width="78" height="22" rx="4.5" fill="#EFF4FB"/>
+      <rect x="142" y="101" width="78" height="22" rx="4.5" fill="#DFE9F7"/>
       <!-- Left active status bar -->
       <rect x="142" y="104.5" width="3" height="15" rx="1.5" fill="#2563EB" opacity="1"/>
       <!-- Status LEDs -->
       <circle cx="151.5" cy="109" r="2.6" fill="#2563EB"/>
       <circle cx="158.5" cy="109" r="1.9" fill="#2563EB" opacity="0.8"/>
-      <rect x="149" y="114.5" width="12" height="2.4" rx="1.2" fill="#94A3B8" opacity="0.7"/>
+      <rect x="149" y="114.5" width="12" height="2.4" rx="1.2" fill="#8798B3" opacity="0.7"/>
       <!-- Ventilation grille slits -->
-      <rect x="168" y="106.5" width="2.4" height="11" rx="1.2" fill="#DCE6F5"/><rect x="173" y="106.5" width="2.4" height="11" rx="1.2" fill="#DCE6F5"/><rect x="178" y="106.5" width="2.4" height="11" rx="1.2" fill="#DCE6F5"/><rect x="183" y="106.5" width="2.4" height="11" rx="1.2" fill="#DCE6F5"/><rect x="188" y="106.5" width="2.4" height="11" rx="1.2" fill="#DCE6F5"/><rect x="193" y="106.5" width="2.4" height="11" rx="1.2" fill="#DCE6F5"/>
+      <rect x="168" y="106.5" width="2.4" height="11" rx="1.2" fill="#C3D4EC"/><rect x="173" y="106.5" width="2.4" height="11" rx="1.2" fill="#C3D4EC"/><rect x="178" y="106.5" width="2.4" height="11" rx="1.2" fill="#C3D4EC"/><rect x="183" y="106.5" width="2.4" height="11" rx="1.2" fill="#C3D4EC"/><rect x="188" y="106.5" width="2.4" height="11" rx="1.2" fill="#C3D4EC"/><rect x="193" y="106.5" width="2.4" height="11" rx="1.2" fill="#C3D4EC"/>
       <!-- Right drive caddy handle -->
-      <rect x="205" y="105.5" width="11" height="13" rx="2.5" fill="#DBEAFE"/>
+      <rect x="205" y="105.5" width="11" height="13" rx="2.5" fill="#CFE1FC"/>
       <rect x="208" y="110.8" width="5" height="2.4" rx="1.2" fill="#2563EB"/>
     
       <!-- Blade chassis -->
-      <rect x="142" y="128" width="78" height="22" rx="4.5" fill="#EFF4FB"/>
+      <rect x="142" y="128" width="78" height="22" rx="4.5" fill="#DFE9F7"/>
       <!-- Left active status bar -->
-      <rect x="142" y="131.5" width="3" height="15" rx="1.5" fill="#94A3B8" opacity="0.45"/>
+      <rect x="142" y="131.5" width="3" height="15" rx="1.5" fill="#8798B3" opacity="0.45"/>
       <!-- Status LEDs -->
-      <circle cx="151.5" cy="136" r="2.6" fill="#94A3B8"/>
-      <circle cx="158.5" cy="136" r="1.9" fill="#DCE6F5" opacity="0.8"/>
-      <rect x="149" y="141.5" width="12" height="2.4" rx="1.2" fill="#94A3B8" opacity="0.7"/>
+      <circle cx="151.5" cy="136" r="2.6" fill="#8798B3"/>
+      <circle cx="158.5" cy="136" r="1.9" fill="#C3D4EC" opacity="0.8"/>
+      <rect x="149" y="141.5" width="12" height="2.4" rx="1.2" fill="#8798B3" opacity="0.7"/>
       <!-- Ventilation grille slits -->
-      <rect x="168" y="133.5" width="2.4" height="11" rx="1.2" fill="#DCE6F5"/><rect x="173" y="133.5" width="2.4" height="11" rx="1.2" fill="#DCE6F5"/><rect x="178" y="133.5" width="2.4" height="11" rx="1.2" fill="#DCE6F5"/><rect x="183" y="133.5" width="2.4" height="11" rx="1.2" fill="#DCE6F5"/><rect x="188" y="133.5" width="2.4" height="11" rx="1.2" fill="#DCE6F5"/><rect x="193" y="133.5" width="2.4" height="11" rx="1.2" fill="#DCE6F5"/>
+      <rect x="168" y="133.5" width="2.4" height="11" rx="1.2" fill="#C3D4EC"/><rect x="173" y="133.5" width="2.4" height="11" rx="1.2" fill="#C3D4EC"/><rect x="178" y="133.5" width="2.4" height="11" rx="1.2" fill="#C3D4EC"/><rect x="183" y="133.5" width="2.4" height="11" rx="1.2" fill="#C3D4EC"/><rect x="188" y="133.5" width="2.4" height="11" rx="1.2" fill="#C3D4EC"/><rect x="193" y="133.5" width="2.4" height="11" rx="1.2" fill="#C3D4EC"/>
       <!-- Right drive caddy handle -->
       <rect x="205" y="132.5" width="11" height="13" rx="2.5" fill="#FFFFFF"/>
-      <rect x="208" y="137.8" width="5" height="2.4" rx="1.2" fill="#94A3B8"/>
+      <rect x="208" y="137.8" width="5" height="2.4" rx="1.2" fill="#8798B3"/>
     
       <!-- Blade chassis -->
-      <rect x="142" y="155" width="78" height="22" rx="4.5" fill="#EFF4FB"/>
+      <rect x="142" y="155" width="78" height="22" rx="4.5" fill="#DFE9F7"/>
       <!-- Left active status bar -->
-      <rect x="142" y="158.5" width="3" height="15" rx="1.5" fill="#94A3B8" opacity="0.45"/>
+      <rect x="142" y="158.5" width="3" height="15" rx="1.5" fill="#8798B3" opacity="0.45"/>
       <!-- Status LEDs -->
-      <circle cx="151.5" cy="163" r="2.6" fill="#94A3B8"/>
-      <circle cx="158.5" cy="163" r="1.9" fill="#DCE6F5" opacity="0.8"/>
-      <rect x="149" y="168.5" width="12" height="2.4" rx="1.2" fill="#94A3B8" opacity="0.7"/>
+      <circle cx="151.5" cy="163" r="2.6" fill="#8798B3"/>
+      <circle cx="158.5" cy="163" r="1.9" fill="#C3D4EC" opacity="0.8"/>
+      <rect x="149" y="168.5" width="12" height="2.4" rx="1.2" fill="#8798B3" opacity="0.7"/>
       <!-- Ventilation grille slits -->
-      <rect x="168" y="160.5" width="2.4" height="11" rx="1.2" fill="#DCE6F5"/><rect x="173" y="160.5" width="2.4" height="11" rx="1.2" fill="#DCE6F5"/><rect x="178" y="160.5" width="2.4" height="11" rx="1.2" fill="#DCE6F5"/><rect x="183" y="160.5" width="2.4" height="11" rx="1.2" fill="#DCE6F5"/><rect x="188" y="160.5" width="2.4" height="11" rx="1.2" fill="#DCE6F5"/><rect x="193" y="160.5" width="2.4" height="11" rx="1.2" fill="#DCE6F5"/>
+      <rect x="168" y="160.5" width="2.4" height="11" rx="1.2" fill="#C3D4EC"/><rect x="173" y="160.5" width="2.4" height="11" rx="1.2" fill="#C3D4EC"/><rect x="178" y="160.5" width="2.4" height="11" rx="1.2" fill="#C3D4EC"/><rect x="183" y="160.5" width="2.4" height="11" rx="1.2" fill="#C3D4EC"/><rect x="188" y="160.5" width="2.4" height="11" rx="1.2" fill="#C3D4EC"/><rect x="193" y="160.5" width="2.4" height="11" rx="1.2" fill="#C3D4EC"/>
       <!-- Right drive caddy handle -->
       <rect x="205" y="159.5" width="11" height="13" rx="2.5" fill="#FFFFFF"/>
-      <rect x="208" y="164.8" width="5" height="2.4" rx="1.2" fill="#94A3B8"/>
+      <rect x="208" y="164.8" width="5" height="2.4" rx="1.2" fill="#8798B3"/>
     
     </g>
   
         
     <g>
-      <path d="M228.4 69 L229.4 63.6 H234.6 L235.6 69 Z" fill="#1E293B" transform="rotate(0 232 84)"/><path d="M228.4 69 L229.4 63.6 H234.6 L235.6 69 Z" fill="#1E293B" transform="rotate(45 232 84)"/><path d="M228.4 69 L229.4 63.6 H234.6 L235.6 69 Z" fill="#1E293B" transform="rotate(90 232 84)"/><path d="M228.4 69 L229.4 63.6 H234.6 L235.6 69 Z" fill="#1E293B" transform="rotate(135 232 84)"/><path d="M228.4 69 L229.4 63.6 H234.6 L235.6 69 Z" fill="#1E293B" transform="rotate(180 232 84)"/><path d="M228.4 69 L229.4 63.6 H234.6 L235.6 69 Z" fill="#1E293B" transform="rotate(225 232 84)"/><path d="M228.4 69 L229.4 63.6 H234.6 L235.6 69 Z" fill="#1E293B" transform="rotate(270 232 84)"/><path d="M228.4 69 L229.4 63.6 H234.6 L235.6 69 Z" fill="#1E293B" transform="rotate(315 232 84)"/>
-      <circle cx="232" cy="84" r="16" fill="#1E293B"/>
-      <circle cx="232" cy="84" r="11.84" fill="#EFF4FB"/>
-      <circle cx="232" cy="75.03999999999999" r="2.24" fill="#FFFFFF" transform="rotate(45 232 84)"/><circle cx="232" cy="75.03999999999999" r="2.24" fill="#FFFFFF" transform="rotate(135 232 84)"/><circle cx="232" cy="75.03999999999999" r="2.24" fill="#FFFFFF" transform="rotate(225 232 84)"/><circle cx="232" cy="75.03999999999999" r="2.24" fill="#FFFFFF" transform="rotate(315 232 84)"/>
-      <circle cx="232" cy="84" r="5.76" fill="#1E293B"/>
-      <circle cx="232" cy="84" r="3.2" fill="#2563EB"/>
-    </g>
-  
-        
-    <g transform="translate(142, 190) rotate(-35) scale(0.92)">
-      <!-- Handle shaft -->
-      <path d="M-3.4 -9 V12 C-3.4 15.5, 3.4 15.5, 3.4 12 V-9 Z" fill="#1E293B"/>
-      <!-- Recessed shaft groove -->
-      <rect x="-1.1" y="-6" width="2.2" height="14" rx="1.1" fill="#94A3B8" opacity="0.65"/>
-      <!-- Open-end jaw head -->
-      <path d="M-8 -18.5 C-8 -11.5, -3.5 -7.5, 0 -7.5 C3.5 -7.5, 8 -11.5, 8 -18.5 C8 -21.8, 5.5 -24, 3.6 -24 V-15.2 H-3.6 V-24 C-5.5 -24, -8 -21.8, -8 -18.5 Z" fill="#1E293B"/>
-      <!-- Ring-end eye -->
-      <circle cx="0" cy="14" r="5" fill="#1E293B"/>
-      <circle cx="0" cy="14" r="2.1" fill="#2563EB"/>
+      <path d="M248.4 64 L249.4 58.6 H254.6 L255.6 64 Z" fill="#1E293B" transform="rotate(0 252 78)"/><path d="M248.4 64 L249.4 58.6 H254.6 L255.6 64 Z" fill="#1E293B" transform="rotate(45 252 78)"/><path d="M248.4 64 L249.4 58.6 H254.6 L255.6 64 Z" fill="#1E293B" transform="rotate(90 252 78)"/><path d="M248.4 64 L249.4 58.6 H254.6 L255.6 64 Z" fill="#1E293B" transform="rotate(135 252 78)"/><path d="M248.4 64 L249.4 58.6 H254.6 L255.6 64 Z" fill="#1E293B" transform="rotate(180 252 78)"/><path d="M248.4 64 L249.4 58.6 H254.6 L255.6 64 Z" fill="#1E293B" transform="rotate(225 252 78)"/><path d="M248.4 64 L249.4 58.6 H254.6 L255.6 64 Z" fill="#1E293B" transform="rotate(270 252 78)"/><path d="M248.4 64 L249.4 58.6 H254.6 L255.6 64 Z" fill="#1E293B" transform="rotate(315 252 78)"/>
+      <circle cx="252" cy="78" r="15" fill="#1E293B"/>
+      <circle cx="252" cy="78" r="11.1" fill="#DFE9F7"/>
+      <circle cx="252" cy="69.6" r="2.1" fill="#FFFFFF" transform="rotate(45 252 78)"/><circle cx="252" cy="69.6" r="2.1" fill="#FFFFFF" transform="rotate(135 252 78)"/><circle cx="252" cy="69.6" r="2.1" fill="#FFFFFF" transform="rotate(225 252 78)"/><circle cx="252" cy="69.6" r="2.1" fill="#FFFFFF" transform="rotate(315 252 78)"/>
+      <circle cx="252" cy="78" r="5.3999999999999995" fill="#1E293B"/>
+      <circle cx="252" cy="78" r="3" fill="#2563EB"/>
     </g>
   
         
@@ -96,130 +84,93 @@
     </g>
   
         
-    <g transform="translate(94, 206) scale(1, 1)">
+    <g transform="translate(78, 206) scale(1, 1)">
       
-        
     
-      <g transform="translate(12.2, -1.6) rotate(0)">
-        <!-- Natural exposed ankle transitioning from trouser hem into shoe collar -->
-        <path d="M-3.2 -9.4 H1.4 L1.7 -5.2 H-3.4 Z" fill="#B67858"/>
-        <path d="M-3.3 -6.6 H1.5 L1.7 -5.0 H-3.4 Z" fill="#B67858" opacity="0.48"/>
-        <!-- Sneaker upper: heel tab, curved collar, tongue, sloping vamp & rounded 3/4 toe box -->
-        <path d="M-5.2 -6.5 C-4.8 -7.4, -3.9 -7.6, -3.1 -6.6 C-2.1 -5.6, -0.5 -5.6, 0.8 -6.6 C1.5 -7.2, 2.4 -6.8, 3.1 -5.8 C4.5 -4.4, 5.200000000000001 -3.8, 7.6000000000000005 -3.0 C8.8 -2.6, 9.4 -1.8, 9.200000000000001 -0.8 L8.600000000000001 -0.2 H-4.8 C-5.8 -0.8, -5.8 -4.8, -5.2 -6.5 Z" fill="#131B29"/>
-        <!-- Subtle heel counter overlay panel -->
-        <path d="M-5.1 -5.8 C-4.0 -5.4, -2.5 -4.4, -2.2 -1.8 H-4.8 C-5.6 -2.4, -5.6 -4.6, -5.1 -5.8 Z" fill="#1E293B" opacity="0.42"/>
-        <!-- Minimalist flat lace bars on vamp -->
+      
+      <g transform="translate(13.8 -1.5) rotate(0)">
+        <rect x="-2.8" y="-12.5" width="4.0" height="8.5" rx="1.2" fill="#B67858"/>
+        <path d="M-5.2 -6.5 C-4.8 -7.4 -3.9 -7.6 -3.1 -6.6 C-2.1 -5.6 -0.5 -5.6 0.8 -6.6 C1.5 -7.2 2.4 -6.8 3.1 -5.8 C4.5 -4.4 5.200000000000001 -3.8 7.6000000000000005 -3.0 C8.8 -2.6 9.4 -1.8 9.200000000000001 -0.8 L8.600000000000001 -0.2 H-4.8 C-5.8 -0.8 -5.8 -4.8 -5.2 -6.5 Z" fill="#131B29"/>
+        <path d="M-5.1 -5.8 C-4.0 -5.4 -2.5 -4.4 -2.2 -1.8 H-4.8 C-5.6 -2.4 -5.6 -4.6 -5.1 -5.8 Z" fill="#1E293B" opacity="0.42"/>
         <rect x="2.0" y="-5.5" width="2.1" height="0.95" rx="0.48" fill="#E2E8F0" transform="rotate(28 3.0 -5.0)"/>
         <rect x="3.5" y="-4.4" width="2.1" height="0.95" rx="0.48" fill="#E2E8F0" transform="rotate(24 4.5 -3.9)"/>
-        <!-- Sculpted sneaker midsole -->
-        <path d="M-5.2 -2.2 H7.799999999999999 C9 -2.2, 9.7 -1.7, 9.799999999999999 -0.9 C9.7 -0.2, 9 0, 7.999999999999999 0 H-4.6 C-5.5 0, -5.7 -1.2, -5.2 -2.2 Z" fill="#E2E8F0"/>
-        <!-- Crisp thin outsole tread -->
-        <path d="M-4.6 -0.5 H8.399999999999999 C9 -0.5, 9.5 -0.7, 9.7 -0.9 C9.6 -0.2, 8.899999999999999 0.2, 7.999999999999999 0.2 H-4.4 C-4.9 0.2, -5.0 -0.3, -4.6 -0.5 Z" fill="#1E293B" opacity="0.52"/>
+        <path d="M-5.2 -2.2 H7.799999999999999 C9 -2.2 9.7 -1.7 9.799999999999999 -0.9 C9.7 -0.2 9 0 7.999999999999999 0 H-4.6 C-5.5 0 -5.7 -1.2 -5.2 -2.2 Z" fill="#E2E8F0"/>
       </g>
-    
-    
-      <g transform="translate(-11.2, 0) rotate(0)">
-        <!-- Natural exposed ankle transitioning from trouser hem into shoe collar -->
-        <path d="M-3.2 -9.4 H1.4 L1.7 -5.2 H-3.4 Z" fill="#D19575"/>
-        <path d="M-3.3 -6.6 H1.5 L1.7 -5.0 H-3.4 Z" fill="#B67858" opacity="0.48"/>
-        <!-- Sneaker upper: heel tab, curved collar, tongue, sloping vamp & rounded 3/4 toe box -->
-        <path d="M-5.2 -6.5 C-4.8 -7.4, -3.9 -7.6, -3.1 -6.6 C-2.1 -5.6, -0.5 -5.6, 0.8 -6.6 C1.5 -7.2, 2.4 -6.8, 3.1 -5.8 C4.5 -4.4, 5.200000000000001 -3.8, 7.6000000000000005 -3.0 C8.8 -2.6, 9.4 -1.8, 9.200000000000001 -0.8 L8.600000000000001 -0.2 H-4.8 C-5.8 -0.8, -5.8 -4.8, -5.2 -6.5 Z" fill="#1E293B"/>
-        <!-- Subtle heel counter overlay panel -->
-        <path d="M-5.1 -5.8 C-4.0 -5.4, -2.5 -4.4, -2.2 -1.8 H-4.8 C-5.6 -2.4, -5.6 -4.6, -5.1 -5.8 Z" fill="#131B29" opacity="0.42"/>
-        <!-- Minimalist flat lace bars on vamp -->
+      <g><path d="M4.95 -35.33 L9.94 -11.52 L16.06 -12.48 L13.45 -36.67 Z" fill="#1A2538"/><circle cx="9.2" cy="-36" r="4.3" fill="#1A2538"/><circle cx="13" cy="-12" r="3.1" fill="#1A2538"/></g>
+      <g><path d="M-3.07 -60.57 L4.75 -34.85 L13.65 -37.15 L8.07 -63.43 Z" fill="#1A2538"/><circle cx="2.5" cy="-62" r="5.75" fill="#1A2538"/><circle cx="9.2" cy="-36" r="4.6" fill="#1A2538"/></g>
+      <rect x="5.4" y="-36.6" width="7.6" height="2" rx="1" fill="#1A2538" opacity="0"/>
+      
+      <g transform="translate(-10.8 0) rotate(0)">
+        <rect x="-2.8" y="-12.5" width="4.0" height="8.5" rx="1.2" fill="#D19575"/>
+        <path d="M-5.2 -6.5 C-4.8 -7.4 -3.9 -7.6 -3.1 -6.6 C-2.1 -5.6 -0.5 -5.6 0.8 -6.6 C1.5 -7.2 2.4 -6.8 3.1 -5.8 C4.5 -4.4 5.200000000000001 -3.8 7.6000000000000005 -3.0 C8.8 -2.6 9.4 -1.8 9.200000000000001 -0.8 L8.600000000000001 -0.2 H-4.8 C-5.8 -0.8 -5.8 -4.8 -5.2 -6.5 Z" fill="#1E293B"/>
+        <path d="M-5.1 -5.8 C-4.0 -5.4 -2.5 -4.4 -2.2 -1.8 H-4.8 C-5.6 -2.4 -5.6 -4.6 -5.1 -5.8 Z" fill="#131B29" opacity="0.42"/>
         <rect x="2.0" y="-5.5" width="2.1" height="0.95" rx="0.48" fill="#E2E8F0" transform="rotate(28 3.0 -5.0)"/>
         <rect x="3.5" y="-4.4" width="2.1" height="0.95" rx="0.48" fill="#E2E8F0" transform="rotate(24 4.5 -3.9)"/>
-        <!-- Sculpted sneaker midsole -->
-        <path d="M-5.2 -2.2 H7.799999999999999 C9 -2.2, 9.7 -1.7, 9.799999999999999 -0.9 C9.7 -0.2, 9 0, 7.999999999999999 0 H-4.6 C-5.5 0, -5.7 -1.2, -5.2 -2.2 Z" fill="#E2E8F0"/>
-        <!-- Crisp thin outsole tread -->
-        <path d="M-4.6 -0.5 H8.399999999999999 C9 -0.5, 9.5 -0.7, 9.7 -0.9 C9.6 -0.2, 8.899999999999999 0.2, 7.999999999999999 0.2 H-4.4 C-4.9 0.2, -5.0 -0.3, -4.6 -0.5 Z" fill="#1E293B" opacity="0.52"/>
+        <path d="M-5.2 -2.2 H7.799999999999999 C9 -2.2 9.7 -1.7 9.799999999999999 -0.9 C9.7 -0.2 9 0 7.999999999999999 0 H-4.6 C-5.5 0 -5.7 -1.2 -5.2 -2.2 Z" fill="#E2E8F0"/>
       </g>
-    
-    <!-- Far/Right braced leg stepping forward-right toward UI -->
-    <path d="M-1.0 -63.0 H10.2 C12.6 -54.0, 14.0 -43.5, 14.6 -33.5 C14.8 -29.5, 14.8 -22.5, 14.6 -15.5 L14.4 -9.6 H8.8 C8.0 -16.5, 7.2 -24.5, 6.8 -32.0 C6.4 -37.5, 4.0 -44.5, 0.2 -50.5 Z" fill="#1A2538"/>
-    <rect x="8.6" y="-11.6" width="6.0" height="2.2" rx="0.9" fill="#27364F" opacity="0.3"/>
-    <!-- Near/Left braced leg planted firmly back-left -->
-    <path d="M-11.2 -63.0 H7.799999999999999 C7.4 -55.0, 3.0 -50.8, -2.0 -49.5 C-3.6 -43.2, -5.0 -37.5, -6.2 -32.5 C-7.4 -25.2, -8.2 -16.5, -8.6 -8.2 H-14.4 C-14.8 -15.5, -15.0 -22.8, -14.0 -30.2 C-13.4 -33.6, -13.2 -37.2, -12.8 -42.5 C-12.4 -49.5, -12 -56.5, -11.2 -63.0 Z" fill="#27364F"/>
-    <path d="M-13.4 -33.2 C-11.0 -32.4, -8.6 -33.0, -6.8 -34.4 C-8.8 -31.8, -11.2 -31.4, -13.6 -32.2 Z" fill="#1A2538" opacity="0.34"/>
-    <rect x="-14.6" y="-10.4" width="6.2" height="2.3" rx="0.9" fill="#1A2538" opacity="0.46"/>
-  
-        <g transform="rotate(2.8 0 -61)">
-          <!-- Far/Right arm (behind chest): extended forward reaching cleanly onto UI/server -->
-          <path d="M7.199999999999999 -104.2 C15.2 -101.2, 22.799999999999997 -99.6, 33.4 -101.4 L33 -96.2 C22.6 -94.4, 14.6 -95.8, 5.199999999999999 -99.2 Z" fill="#1D4ED8"/>
-          
-    <g transform="translate(33.2, -98.8) rotate(82)">
-      <rect x="-2.55" y="-1.3" width="5.1" height="2.6" rx="1.2" fill="#1E293B" opacity="0.65"/>
-    </g>
-  
-          
-      <g transform="translate(37.599999999999994, -99) rotate(-6) scale(1, 1)">
-        <!-- Tapered wrist bridge -->
-        <path d="M-4.6 -1.7 L-1.2 -2.1 L-1.2 2.1 L-4.6 1.7 Z" fill="#B67858"/>
-        <!-- Palm + gracefully curved fingers -->
-        <path d="M-1.8 -2.2 C0.8 -2.7, 4.6 -2.3, 6.8 -0.8 C7.6 -0.2, 7.2 1.6, 5.8 2.1 C4.0 2.7, 1.0 2.5, -1.6 2.1 C-2.4 1.9, -2.6 -1.9, -1.8 -2.2 Z" fill="#B67858"/>
-        <!-- Sculpted thumb -->
-        <path d="M-0.6 -1.8 C0.9 -3.6, 3.2 -3.7, 3.8 -2.4 C4.1 -1.5, 2.5 -0.8, 0.8 -0.8 Z" fill="#B67858"/>
-        <!-- Subtle inner palm fold -->
-        <path d="M0.4 0.8 C2.2 1.0, 4.0 0.7, 5.2 0.2 C4.2 1.3, 2.2 1.6, 0.4 1.3 Z" fill="#B67858" opacity="0.28"/>
+      <g><path d="M-11.23 -36.76 L-14.65 -11.05 L-8.55 -9.95 L-2.77 -35.24 Z" fill="#27364F"/><circle cx="-7" cy="-36" r="4.3" fill="#27364F"/><circle cx="-11.6" cy="-10.5" r="3.1" fill="#27364F"/></g>
+      <g><path d="M-8.17 -62.98 L-11.53 -36.78 L-2.47 -35.22 L3.17 -61.02 Z" fill="#27364F"/><circle cx="-2.5" cy="-62" r="5.75" fill="#27364F"/><circle cx="-7" cy="-36" r="4.6" fill="#27364F"/></g>
+      <rect x="-10.8" y="-36.6" width="7.6" height="2" rx="1" fill="#1A2538" opacity="0.3"/>
+    <rect x="-9.6" y="-67" width="19.4" height="16" rx="6" fill="#27364F"/>
+    <g transform="rotate(3 0 -61)">
+      
+        <g><path d="M27.31 -96.7 L47.4 -90.99 L48.6 -95.01 L28.69 -101.3 Z" fill="#B67858"/><circle cx="28" cy="-99" r="2.4" fill="#B67858"/><circle cx="48" cy="-93" r="2.1" fill="#B67858"/></g>
+        <g><path d="M6.39 -97.22 L27.65 -95.62 L28.35 -102.38 L7.21 -105.18 Z" fill="#1D4ED8"/><circle cx="6.8" cy="-101.2" r="4" fill="#1D4ED8"/><circle cx="28" cy="-99" r="3.4" fill="#1D4ED8"/></g>
+        <g><path d="M27.02 -95.74 L43.6 -91.4 L45.2 -96.76 L28.98 -102.26 Z" fill="#1D4ED8"/><circle cx="28" cy="-99" r="3.4" fill="#1D4ED8"/><circle cx="44.4" cy="-94.08" r="2.8" fill="#1D4ED8"/></g>
+        <g opacity="0.55"><path d="M41.97 -91.78 L43.6 -91.4 L45.2 -96.76 L43.63 -97.34 Z" fill="#1D4ED8"/><circle cx="42.8" cy="-94.56" r="2.9" fill="#1D4ED8"/><circle cx="44.4" cy="-94.08" r="2.8" fill="#1D4ED8"/></g>
+      
+      <g transform="translate(48 -93) rotate(-38)">
+        <rect x="-9" y="-1.7" width="31" height="3.4" rx="1.7" fill="#8798B3"/>
+        <rect x="-9" y="-0.5" width="31" height="1" rx="0.5" fill="#475569" opacity="0.35"/>
+        <path d="M21 -4.8 C24 -7.4 30.6 -6.8 32.4 -2.6 L29.4 -1.5 V1.5 L32.4 2.6 C30.6 6.8 24 7.4 21 4.8 Z" fill="#8798B3"/>
+        <circle cx="-8.6" cy="0" r="2.1" fill="#2563EB"/>
       </g>
-    
-          
-      <g>
-        <!-- Natural 3/4 neck aligned with upper spine -->
-        <path d="M-3.9000000000000004 -119 H2.3 L4.1 -107.7 C4.1 -106.1, -5.1000000000000005 -106.1, -5.1000000000000005 -107.7 Z" fill="#D19575"/>
-        <!-- Subtle curved jaw shadow on upper neck -->
-        <path d="M-3.9000000000000004 -118.5 H2.3 V-113.9 Q0 -111.9 -3.9000000000000004 -114.1 Z" fill="#B67858"/>
-        <!-- Head & volumetric hair pivot smoothly around top of neck -->
-        <g transform="rotate(4 -0.8 -117)">
-          
-        <g transform="translate(-8.8, -130.5) rotate(-22)">
+      <g transform="translate(48 -93) rotate(16.7)">
+        <circle cx="0" cy="0" r="2.6" fill="#B67858"/>
+        <ellipse cx="2.4" cy="0" rx="4.4" ry="3.7" fill="#B67858"/>
+        <path d="M0.4 -3.2 C2.6 -5.6 6 -5.2 6.4 -3 C6.6 -1.8 4.6 -1.4 2.4 -1.6 Z" fill="#B67858"/>
+        <rect x="3.0" y="-2.4" width="0.9" height="5.0" rx="0.45" fill="#B67858" opacity="0.45"/>
+        <rect x="5.0" y="-2.0" width="0.9" height="4.2" rx="0.45" fill="#B67858" opacity="0.45"/>
+      </g>
+      <g transform="rotate(4 0.3 -116)">
+        <g transform="translate(-7.9, -130.5) rotate(-22)">
           <ellipse cx="0" cy="0" rx="5.8" ry="4.8" fill="#1E222E"/>
           <ellipse cx="-0.6" cy="-1.2" rx="3.0" ry="2.2" fill="#343B4F" opacity="0.55"/>
         </g>
-      
-          <!-- Sculpted 3/4 oval head facing right with gentle jaw/chin contour -->
-          <path d="M0.9999999999999999 -134.1 C7 -134.1, 9.6 -129.1, 9.2 -123.5 C8.799999999999999 -118.3, 5.199999999999999 -115.1, 1.4 -114.9 C-3.2 -115, -7 -118.5, -7.4 -123.9 C-7.800000000000001 -129.7, -4.800000000000001 -134.1, 0.9999999999999999 -134.1 Z" fill="#D19575"/>
-          <!-- Subtle ear on back-cheek -->
-          <ellipse cx="-5.800000000000001" cy="-123.3" rx="1.9" ry="2.7" fill="#D19575"/>
-          <path d="M-6 -124.3 A1.1 1.6 0 0 1 -6 -122.1" fill="#B67858"/>
-          
-        <path d="M-6.2 -118.9 C-10.4 -123.3, -10.200000000000001 -135.9, 0.9999999999999999 -137 C7.8 -137.3, 10.4 -131.7, 9.4 -127.5 C5.3999999999999995 -130.5, -1.0000000000000002 -130.5, -4 -126.3 C-5.4 -124.3, -4.800000000000001 -120.7, -6.2 -118.9 Z" fill="#1E222E"/>
-      
-        </g>
       </g>
+      
+    <path d="M-3.3000000000000003 -121 H3.9 L5.1 -107 H-4.5 Z" fill="#D19575"/>
+    <path d="M-3.3000000000000003 -118 H3.9 L4.2 -112.4 Q0.3 -109.8 -3.6 -112.4 Z" fill="#B67858"/>
+      <g transform="rotate(4 0.3 -116)">
+    <path d="M1.9 -134.1 C7.9 -134.1, 10.5 -129.1, 10.1 -123.5 C9.7 -118.3, 6.1 -115.1, 2.3 -114.9 C-2.3 -115, -6.1 -118.5, -6.5 -123.9 C-6.9 -129.7, -3.9000000000000004 -134.1, 1.9 -134.1 Z" fill="#D19575"/>
+    <ellipse cx="-4.9" cy="-123.3" rx="1.9" ry="2.7" fill="#D19575"/>
+    <path d="M-5.1 -124.3 A1.1 1.6 0 0 1 -5.1 -122.1" fill="#B67858"/>
     
-          
-      <g>
-        <path d="M-4.6 -110.8 C-8.0 -109.8, -10.6 -105.7, -11.4 -100.1 C-11.8 -92, -8.6 -75, -11.2 -61 Q0.5 -57.8 10.2 -61 C8.799999999999999 -75, 10.4 -92, 9.6 -100.1 C9 -104.1, 7.8 -109.4, 4.8 -110.4 Q1.2 -105.60000000000001 -4.6 -110.8 Z" fill="#2563EB"/>
-        <!-- 3/4 crewneck collar shifted naturally toward right chest -->
-        <path d="M-3.8 -110.4 Q1.6 -105.2 5.4 -110.2 Q1.6 -108 -3.8 -110.4 Z" fill="#FFFFFF"/>
-        <!-- Subtle back-flank 3/4 depth shading -->
-        <path d="M-11.4 -99.7 C-11.6 -92, -8.6 -75, -11.2 -61 L-7.799999999999999 -60 C-5.6 -75, -8 -92, -8 -99.7 Z" fill="#1D4ED8" opacity="0.28"/>
-        <!-- Subtle ribbed knit bottom hem -->
-        <path d="M-10.799999999999999 -63.6 Q0.5 -60.6 9.799999999999999 -63.6 L10.2 -61 Q0.5 -57.8 -11.2 -61 Z" fill="#1D4ED8" opacity="0.26"/>
+        <path d="M-5.3 -118.9 C-9.5 -123.3, -9.3 -135.9, 1.9 -137 C8.7 -137.3, 11.3 -131.7, 10.3 -127.5 C6.3 -130.5, -0.10000000000000009 -130.5, -3.0999999999999996 -126.3 C-4.5 -124.3, -3.9000000000000004 -120.7, -5.3 -118.9 Z" fill="#1E222E"/>
       </g>
-    
-          <!-- Near/Left arm (foreground): full-length arm hanging naturally slightly back to counterbalance reach -->
-          <path d="M-5.2 -100.8 C-6.8 -89.8, -8 -78.0, -8 -66.8 L-6 -67.2 C-5.800000000000001 -78.0, -4.800000000000001 -89.8, -3.2 -100.2 Z" fill="#1D4ED8" opacity="0.28"/>
-          <path d="M-10.4 -103.5 C-14.2 -93.8, -15.399999999999999 -82.0, -14.600000000000001 -70.0 L-12.8 -58.2 L-8 -59.0 L-9 -71.0 C-9.4 -81.2, -7.6000000000000005 -92.0, -4.800000000000001 -100.8 C-5.800000000000001 -104.0, -9 -105.0, -10.4 -103.5 Z" fill="#2563EB"/>
-          
-    <g transform="translate(-10.4, -58.6) rotate(-8)">
-      <rect x="-2.45" y="-1.3" width="4.9" height="2.6" rx="1.2" fill="#1D4ED8" opacity="0.65"/>
+      <clipPath id="chc2"><path d="M-4.3 -110.4 C-7.3 -109.8 -9.8 -107.8 -10.8 -103.4 C-11.6 -101 -11.8 -97 -11.6 -92 L-8.6 -76 L-10.6 -60.5 H9.8 L8.2 -76 L9.4 -92 C9.6 -97 9.4 -101 8.799999999999999 -103.4 C8 -107.4 7.5 -109.8 5.1 -110.4 Z"/></clipPath>
+      
+      <path d="M-4.3 -110.4 C-7.3 -109.8 -9.8 -107.8 -10.8 -103.4 C-11.6 -101 -11.8 -97 -11.6 -92 L-8.6 -76 L-10.6 -60.5 H9.8 L8.2 -76 L9.4 -92 C9.6 -97 9.4 -101 8.799999999999999 -103.4 C8 -107.4 7.5 -109.8 5.1 -110.4 Z" fill="#2563EB"/>
+      <path d="M-11.4 -103 C-11.6 -97 -8.6 -80 -10.6 -60.5 L-7.199999999999999 -60.5 C-5.3999999999999995 -80 -8 -97 -8 -103 Z" fill="#1D4ED8" opacity="0.28"/>
+      <rect x="-12.6" y="-64.2" width="24.4" height="4.4" fill="#1D4ED8" opacity="0.28" clip-path="url(#chc2)"/>
+      
+    <path d="M-5.1000000000000005 -110.6 Q0.5 -101.6 5.8999999999999995 -110.6 Z" fill="#1D4ED8"/>
+    <path d="M-4.1000000000000005 -110.6 Q0.5 -103.6 4.8999999999999995 -110.6 Z" fill="#D19575"/>
+    <path d="M-4.1000000000000005 -110.6 Q0.5 -106.6 4.8999999999999995 -110.6 Z" fill="#B67858" opacity="0.5"/>
+      <g clip-path="url(#chc2)"><g opacity="0.38"><path d="M-10.35 -100.86 L-13.45 -78.56 L-6.75 -77.44 L-2.45 -99.54 Z" fill="#1D4ED8"/><circle cx="-6.4" cy="-100.2" r="4" fill="#1D4ED8"/><circle cx="-10.1" cy="-78" r="3.4" fill="#1D4ED8"/></g></g>
+      
+        <g><path d="M-14.9 -77.95 L-14.1 -55.95 L-9.9 -56.05 L-10.1 -78.05 Z" fill="#D19575"/><circle cx="-12.5" cy="-78" r="2.4" fill="#D19575"/><circle cx="-12" cy="-56" r="2.1" fill="#D19575"/></g>
+        <g><path d="M-12.75 -101.83 L-15.86 -78.54 L-9.14 -77.46 L-4.85 -100.57 Z" fill="#2563EB"/><circle cx="-8.8" cy="-101.2" r="4" fill="#2563EB"/><circle cx="-12.5" cy="-78" r="3.4" fill="#2563EB"/></g>
+        <g><path d="M-15.9 -77.92 L-14.89 -59.9 L-9.29 -60.02 L-9.1 -78.08 Z" fill="#2563EB"/><circle cx="-12.5" cy="-78" r="3.4" fill="#2563EB"/><circle cx="-12.09" cy="-59.96" r="2.8" fill="#2563EB"/></g>
+        <g opacity="0.55"><path d="M-15.03 -61.65 L-14.89 -59.9 L-9.29 -60.02 L-9.23 -61.79 Z" fill="#1D4ED8"/><circle cx="-12.13" cy="-61.72" r="2.9" fill="#1D4ED8"/><circle cx="-12.09" cy="-59.96" r="2.8" fill="#1D4ED8"/></g>
+      
+      <g transform="translate(-12 -56) rotate(88.7) scale(1.25)">
+      <circle cx="0" cy="0" r="2.5" fill="#D19575"/>
+      <path d="M-1.2 -2.7 C2 -3.3 6 -2.9 8.2 -1.1 C9.2 -0.2 8.6 1.9 6.8 2.5 C4 3.2 0.8 3.1 -1.4 2.7 Z" fill="#D19575"/>
+      <path d="M0.6 -2.3 C2.2 -5 5.6 -5 6.2 -3.4 C6.5 -2.3 4.2 -1.5 1.8 -1.4 Z" fill="#D19575"/>
+      <path d="M1.6 0.6 C3.8 0.9 5.8 0.6 7.2 -0.1 C6 1.2 3.6 1.7 1.6 1.4 Z" fill="#B67858" opacity="0.32"/>
     </g>
-  
-          
-      <g transform="translate(-9.6, -54) rotate(84) scale(1, 1)">
-        <!-- Tapered wrist bridge -->
-        <path d="M-4.6 -1.7 L-1.2 -2.1 L-1.2 2.1 L-4.6 1.7 Z" fill="#D19575"/>
-        <!-- Palm + gracefully curved fingers -->
-        <path d="M-1.8 -2.2 C0.8 -2.7, 4.6 -2.3, 6.8 -0.8 C7.6 -0.2, 7.2 1.6, 5.8 2.1 C4.0 2.7, 1.0 2.5, -1.6 2.1 C-2.4 1.9, -2.6 -1.9, -1.8 -2.2 Z" fill="#D19575"/>
-        <!-- Sculpted thumb -->
-        <path d="M-0.6 -1.8 C0.9 -3.6, 3.2 -3.7, 3.8 -2.4 C4.1 -1.5, 2.5 -0.8, 0.8 -0.8 Z" fill="#D19575"/>
-        <!-- Subtle inner palm fold -->
-        <path d="M0.4 0.8 C2.2 1.0, 4.0 0.7, 5.2 0.2 C4.2 1.3, 2.2 1.6, 0.4 1.3 Z" fill="#B67858" opacity="0.28"/>
-      </g>
-    
-        </g>
-      
     </g>
+    </g>
+</g>
 </svg>

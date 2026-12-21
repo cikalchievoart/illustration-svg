@@ -1,21 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="640" height="480" fill="none">
+<g transform="translate(-3 -3.5)">
 <g>
-      <rect x="94" y="63" width="144" height="128" rx="12" fill="#DCE7FB"/>
-      <rect x="88" y="56" width="144" height="128" rx="12" fill="#EFF4FB"/>
-      <rect x="89.5" y="57.5" width="141" height="125" rx="10.5" fill="#EFF4FB"/>
+      <rect x="94" y="63" width="144" height="128" rx="12" fill="#CCDAF5"/>
+      <rect x="88" y="56" width="144" height="128" rx="12" fill="#DFE9F7"/>
+      <rect x="89.5" y="57.5" width="141" height="125" rx="10.5" fill="#DFE9F7"/>
       
       <path d="M88 68 C88 61.4, 93.4 56, 100 56 H220 C226.6 56, 232 61.4, 232 68 V69 H88 Z" fill="#1E50B5"/>
       
         <rect x="120" y="152" width="80" height="5.5" rx="2.75" fill="#1E293B" opacity="0.82"/>
-        <rect x="132" y="164" width="56" height="4.5" rx="2.25" fill="#94A3B8"/>
+        <rect x="132" y="164" width="56" height="4.5" rx="2.25" fill="#8798B3"/>
       
     </g>
   
         
     <g>
       <!-- Soft offset depth -->
-      <path d="M164 79.9888 L202 139.2688 C205 144.2688, 200 148.2688, 195 148.2688 H133 C128 148.2688, 123 144.2688, 126 139.2688 Z" fill="#DCE7FB"/>
+      <path d="M164 79.9888 L202 139.2688 C205 144.2688, 200 148.2688, 195 148.2688 H133 C128 148.2688, 123 144.2688, 126 139.2688 Z" fill="#CCDAF5"/>
       <!-- Bold outer accent triangle -->
       <path d="M155.8 77.9888 C158.4 72.9888, 161.6 72.9888, 164.2 77.9888 L198 135.2688 C201 140.2688, 197 144.2688, 192 144.2688 H128 C123 144.2688, 119 140.2688, 122 135.2688 Z" fill="#1E50B5"/>
       <!-- Crisp inner triangle recess -->
@@ -26,4 +27,5 @@
         <circle cx="160" cy="121.5104" r="2.5915999999999997" fill="#1E50B5"/>
       
     </g>
+</g>
 </svg>

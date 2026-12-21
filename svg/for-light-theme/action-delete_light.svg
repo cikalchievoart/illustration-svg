@@ -1,42 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="640" height="480" fill="none">
+<g transform="translate(-11 4)">
 <g><circle cx="112" cy="102" r="2" fill="#2563EB"/><circle cx="114" cy="112" r="2" fill="#2563EB"/></g>
         
-        <g transform="translate(122, 46) rotate(13 28 34)">
+        <g transform="translate(124, 28) rotate(10 28 34)">
           <!-- Offset tint -->
-          <path d="M6 7 H42 L56 21 V68 C56 71.5, 53.5 74, 50 74 H12 C8.5 74, 6 71.5, 6 68 Z" fill="#DBEAFE"/>
+          <path d="M6 7 H42 L56 21 V68 C56 71.5, 53.5 74, 50 74 H12 C8.5 74, 6 71.5, 6 68 Z" fill="#CFE1FC"/>
           <!-- Page body with dog-ear corner -->
-          <path d="M0 6 C0 2.5, 2.5 0, 6 0 H38 L52 14 V62 C52 65.5, 49.5 68, 46 68 H6 C2.5 68, 0 65.5, 0 62 Z" fill="#EFF4FB"/>
+          <path d="M0 6 C0 2.5, 2.5 0, 6 0 H38 L52 14 V62 C52 65.5, 49.5 68, 46 68 H6 C2.5 68, 0 65.5, 0 62 Z" fill="#DFE9F7"/>
           <!-- Folded dog-ear flap -->
-          <path d="M38 0 V10 C38 12.2, 39.8 14, 42 14 H52 Z" fill="#DCE6F5"/>
+          <path d="M38 0 V10 C38 12.2, 39.8 14, 42 14 H52 Z" fill="#C3D4EC"/>
           <!-- Document lines -->
           <rect x="10" y="18" width="24" height="5" rx="2.5" fill="#1E293B" opacity="0.8"/>
-          <rect x="10" y="29" width="32" height="4" rx="2" fill="#94A3B8"/>
-          <rect x="10" y="38" width="28" height="4" rx="2" fill="#DCE6F5"/>
-          <rect x="10" y="48" width="32" height="10" rx="4" fill="#DBEAFE"/>
+          <rect x="10" y="29" width="32" height="4" rx="2" fill="#8798B3"/>
+          <rect x="10" y="38" width="28" height="4" rx="2" fill="#C3D4EC"/>
+          <rect x="10" y="48" width="32" height="10" rx="4" fill="#CFE1FC"/>
         </g>
       
         <g transform="translate(118, 128) scale(1.22)">
           
     <g>
       <!-- Depth shadow -->
-      <path d="M9 18 L14 60 C14.5 63, 17 65, 20 65 H46 C49 65, 51.5 63, 52 60 L57 18 Z" fill="#DBEAFE"/>
+      <path d="M9 18 L14 60 C14.5 63, 17 65, 20 65 H46 C49 65, 51.5 63, 52 60 L57 18 Z" fill="#CFE1FC"/>
       <!-- Inner dark mouth cavity -->
       <ellipse cx="28" cy="15" rx="23" ry="4.5" fill="#FFFFFF"/>
       <!-- Main tapered bin body -->
       <path d="M4 15 L9.5 56.5 C10 59.5, 12.5 61.5, 15.5 61.5 H40.5 C43.5 61.5, 46 59.5, 46.5 56.5 L52 15 Z" fill="#1E293B"/>
       <!-- Top rolled rim collar -->
-      <rect x="2" y="13" width="52" height="5.5" rx="2.75" fill="#EFF4FB"/>
+      <rect x="2" y="13" width="52" height="5.5" rx="2.75" fill="#DFE9F7"/>
       <!-- Subtle vertical flute ribs -->
-      <rect x="15.5" y="23.5" width="3.8" height="29.5" rx="1.9" fill="#94A3B8" opacity="0.85"/>
-      <rect x="26.1" y="23.5" width="3.8" height="29.5" rx="1.9" fill="#94A3B8" opacity="0.85"/>
-      <rect x="36.7" y="23.5" width="3.8" height="29.5" rx="1.9" fill="#94A3B8" opacity="0.85"/>
+      <rect x="15.5" y="23.5" width="3.8" height="29.5" rx="1.9" fill="#8798B3" opacity="0.85"/>
+      <rect x="26.1" y="23.5" width="3.8" height="29.5" rx="1.9" fill="#8798B3" opacity="0.85"/>
+      <rect x="36.7" y="23.5" width="3.8" height="29.5" rx="1.9" fill="#8798B3" opacity="0.85"/>
       <!-- Bottom foot rim -->
-      <rect x="12" y="58" width="32" height="3.5" rx="1.75" fill="#94A3B8" opacity="0.4"/>
+      <rect x="12" y="58" width="32" height="3.5" rx="1.75" fill="#8798B3" opacity="0.4"/>
       <!-- Open tilted lid with ergonomic handle -->
       <g transform="rotate(-18 8 11)">
-        <rect x="-1" y="2.5" width="56" height="8" rx="4" fill="#EFF4FB"/>
-        <rect x="2" y="7.5" width="50" height="3" rx="1.5" fill="#DCE6F5"/>
+        <rect x="-1" y="2.5" width="56" height="8" rx="4" fill="#DFE9F7"/>
+        <rect x="2" y="7.5" width="50" height="3" rx="1.5" fill="#C3D4EC"/>
         <path d="M18 2.5 V-1.5 C18 -4, 36 -4, 36 -1.5 V2.5 H31.5 V-0.5 H22.5 V2.5 Z" fill="#1E293B"/>
       </g>
     </g>
@@ -44,7 +45,7 @@
         </g>
         
     <g>
-      <circle cx="211.5" cy="79.5" r="21" fill="#DBEAFE"/>
+      <circle cx="211.5" cy="79.5" r="21" fill="#CFE1FC"/>
       <circle cx="208" cy="76" r="21" fill="#2563EB"/>
       
         <g transform="translate(208, 76) scale(1.0062499999999999)">
@@ -53,4 +54,5 @@
         </g>
       
     </g>
+</g>
 </svg>

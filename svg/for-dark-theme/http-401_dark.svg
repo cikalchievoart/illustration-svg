@@ -1,31 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="640" height="480" fill="none">
+<g transform="translate(-8.5 3)">
 <g>
-      <rect x="84" y="67" width="118" height="130" rx="12" fill="#1D3152"/>
-      <rect x="78" y="60" width="118" height="130" rx="12" fill="#222B3F"/>
-      <rect x="79.5" y="61.5" width="115" height="127" rx="10.5" fill="#222B3F"/>
+      <rect x="84" y="67" width="118" height="130" rx="12" fill="#223A63"/>
+      <rect x="78" y="60" width="118" height="130" rx="12" fill="#2B3752"/>
+      <rect x="79.5" y="61.5" width="115" height="127" rx="10.5" fill="#2B3752"/>
       
-      <path d="M78 72 C78 65.4, 83.4 60, 90 60 H184 C190.6 60, 196 65.4, 196 72 V80 H78 Z" fill="#1B2335"/>
+      <path d="M78 72 C78 65.4, 83.4 60, 90 60 H184 C190.6 60, 196 65.4, 196 72 V80 H78 Z" fill="#222C43"/>
       <circle cx="89" cy="70" r="2.2" fill="#60A5FA"/>
-      <circle cx="96.5" cy="70" r="2.2" fill="#7B8EB2"/>
-      <circle cx="104" cy="70" r="2.2" fill="#7B8EB2" opacity="0.65"/>
-      <rect x="114" y="67.2" width="70" height="5.6" rx="2.8" fill="#171E2E" opacity="0.85"/>
+      <circle cx="96.5" cy="70" r="2.2" fill="#8499C2"/>
+      <circle cx="104" cy="70" r="2.2" fill="#8499C2" opacity="0.65"/>
+      <rect x="114" y="67.2" width="70" height="5.6" rx="2.8" fill="#1C2335" opacity="0.85"/>
     
       
       
         <!-- Avatar badge -->
-        <circle cx="137" cy="110" r="16" fill="#1D3152"/>
+        <circle cx="137" cy="110" r="16" fill="#223A63"/>
         <circle cx="137" cy="105" r="5.8" fill="#60A5FA"/>
         <path d="M126.5 119.5 C126.5 113, 147.5 113, 147.5 119.5 Z" fill="#60A5FA"/>
         <!-- Username bar -->
-        <rect x="113" y="132" width="48" height="4.8" rx="2.4" fill="#7B8EB2"/>
+        <rect x="113" y="132" width="48" height="4.8" rx="2.4" fill="#8499C2"/>
         <!-- Masked password field -->
-        <rect x="103" y="143" width="68" height="16" rx="5" fill="#171E2E"/>
-        <circle cx="115" cy="151" r="2.3" fill="#3B4A6B"/>
-        <circle cx="126" cy="151" r="2.3" fill="#3B4A6B"/>
-        <circle cx="137" cy="151" r="2.3" fill="#3B4A6B"/>
-        <circle cx="148" cy="151" r="2.3" fill="#3B4A6B"/>
-        <circle cx="159" cy="151" r="2.3" fill="#3B4A6B"/>
+        <rect x="103" y="143" width="68" height="16" rx="5" fill="#1C2335"/>
+        <circle cx="115" cy="151" r="2.3" fill="#5A6C94"/>
+        <circle cx="126" cy="151" r="2.3" fill="#5A6C94"/>
+        <circle cx="137" cy="151" r="2.3" fill="#5A6C94"/>
+        <circle cx="148" cy="151" r="2.3" fill="#5A6C94"/>
+        <circle cx="159" cy="151" r="2.3" fill="#5A6C94"/>
         <!-- Sign-in CTA button -->
         <rect x="103" y="165" width="68" height="14" rx="7" fill="#60A5FA"/>
         <rect x="122" y="170.5" width="30" height="3" rx="1.5" fill="#0F172A" opacity="0.88"/>
@@ -35,11 +36,11 @@
         
     <g transform="translate(137, 64) scale(0.96)">
       <!-- Metallic shackle -->
-      <path fill-rule="evenodd" d="M-12.5 -3 V-14.5 C-12.5 -22.5, -6.8 -28, 0 -28 C6.8 -28, 12.5 -22.5, 12.5 -14.5 V-3 H7.4 V-14.5 C7.4 -19.2, 4.3 -22.8, 0 -22.8 C-4.3 -22.8, -7.4 -19.2, -7.4 -14.5 V-3 Z" fill="#3B4A6B"/>
+      <path fill-rule="evenodd" d="M-12.5 -3 V-14.5 C-12.5 -22.5, -6.8 -28, 0 -28 C6.8 -28, 12.5 -22.5, 12.5 -14.5 V-3 H7.4 V-14.5 C7.4 -19.2, 4.3 -22.8, 0 -22.8 C-4.3 -22.8, -7.4 -19.2, -7.4 -14.5 V-3 Z" fill="#5A6C94"/>
       <!-- Shackle highlight -->
-      <path d="M-10.2 -14 C-10.2 -20.2, -5.8 -25, 0 -25 C-3.2 -24.5, -8.2 -20, -8.2 -14 V-5 H-10.2 Z" fill="#7B8EB2" opacity="0.5"/>
+      <path d="M-10.2 -14 C-10.2 -20.2, -5.8 -25, 0 -25 C-3.2 -24.5, -8.2 -20, -8.2 -14 V-5 H-10.2 Z" fill="#8499C2" opacity="0.5"/>
       <!-- Body depth -->
-      <rect x="-15" y="-1" width="35" height="27" rx="7.5" fill="#1D3152"/>
+      <rect x="-15" y="-1" width="35" height="27" rx="7.5" fill="#223A63"/>
       <!-- Main body -->
       <rect x="-17.5" y="-4" width="35" height="27" rx="7.5" fill="#60A5FA"/>
       <!-- Right-side bevel shade -->
@@ -54,8 +55,8 @@
     <g transform="translate(228, 152) rotate(-28) scale(1.05)">
       <!-- Shadow -->
       <g transform="translate(2, 2.5)" opacity="0.45">
-        <circle cx="-2" cy="0" r="10.5" fill="#1D3152"/>
-        <rect x="6" y="-2.5" width="24" height="5" rx="2.5" fill="#1D3152"/>
+        <circle cx="-2" cy="0" r="10.5" fill="#223A63"/>
+        <rect x="6" y="-2.5" width="24" height="5" rx="2.5" fill="#223A63"/>
       </g>
       <!-- Key bow with ergonomic hole -->
       <path fill-rule="evenodd" d="M-12.5 0 A10.5 10.5 0 1 0 8.5 0 A10.5 10.5 0 1 0 -12.5 0 Z M-6.2 0 A3.6 3.6 0 1 1 1.0 0 A3.6 3.6 0 1 1 -6.2 0 Z" fill="#60A5FA"/>
@@ -67,4 +68,5 @@
       <rect x="17" y="1.8" width="3.8" height="6.2" rx="1.4" fill="#60A5FA"/>
       <rect x="23.8" y="1.8" width="4.2" height="8.2" rx="1.4" fill="#60A5FA"/>
     </g>
+</g>
 </svg>
